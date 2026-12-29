@@ -1,95 +1,110 @@
-<img src="https://avatars.githubusercontent.com/u/30608?s=400&u=9981702b118cd607737f561e666b64b6ed9475c8&v=4" alt="avatar" width="100" style="border-radius: 50%;" />
-
 # Joseph Kordish
 
-**Distinguished Engineer | Platform, Reliability & Security Systems**
+**Distinguished Engineer | SRE, Platform Infrastructure & Cloud Security**
 
-San Antonio, TX • [joe@kordish.rs](mailto:joe@kordish.rs) • [github.com/jkordish](https://github.com/jkordish) • [linkedin.com/in/jkordish](https://www.linkedin.com/in/jkordish)
+San Antonio, TX · Remote · Open to international relocation
+
+[joe@kordish.rs](mailto:joe@kordish.rs) · [kordish.rs](https://kordish.rs) · [github.com/jkordish](https://github.com/jkordish) · [linkedin.com/in/jkordish](https://www.linkedin.com/in/jkordish)
 
 ## Summary
 
-Distinguished engineer with 20+ years in infrastructure and security, including 13+ years across Mandiant, FireEye, and Trellix. Built secure, reliable cloud platforms for security products with deep experience in AWS, Kubernetes (EKS), infrastructure as code, GitOps, observability, resilience engineering, and cloud governance. Strongest where reliability, security, scale, and operational clarity all matter at once.
+Distinguished Engineer with 20+ years in infrastructure and security, including 13+ years across Mandiant, FireEye, and Trellix. Designs and operates multi-region AWS/EKS platforms and establishes technical standards for reliability, delivery, and cloud governance. Hands-on work spans Kubernetes capacity management, Linux, networking, incident response, and Rust operational tooling. Independent projects explore evidence-driven AI systems and secure private workspaces.
 
 ## Skills
 
-- **Cloud & Platform:** AWS, Kubernetes (EKS), Lambda, EC2, S3, RDS Serverless, multi-region architecture, IPv6
-- **Infrastructure & Delivery:** Terraform, Helm, Ansible, Packer, GitHub Actions, GitOps, CI/CD automation
-- **Reliability & Observability:** SLO/SLI, incident response, postmortems, capacity planning, Prometheus, Grafana, CloudWatch, Fluent Bit, New Relic
-- **Languages & Security:** Rust, Python, Go, Shell, FedRAMP, PCI DSS, SOC 2, vulnerability assessments, cloud governance
+- **Cloud & Platform:** AWS, Kubernetes (EKS), Karpenter, multi-region architecture, Linux, networking, IPv6
+- **Automation & Delivery:** Terraform, Helm, Ansible, Packer, GitHub Actions, GitOps, CI/CD
+- **Reliability & Operations:** SLOs/SLIs, incident response, post-incident reviews, capacity planning, autoscaling, runbooks
+- **Observability:** Prometheus, Grafana, CloudWatch, Fluent Bit, New Relic
+- **Data Platforms:** Kafka/MSK, Flink, OpenSearch, EMR/Spark, Apache Iceberg, S3, Lambda
+- **Security & Governance:** Cloud governance, FedRAMP-aligned infrastructure controls, PCI DSS, SOC 2, vulnerability assessment
+- **Systems Tooling:** Rust, Python, Go, shell scripting, CLI and AWS Lambda automation
 
 ## Professional Experience
 
-*Continuous progression across Mandiant, FireEye, and Trellix through acquisition and operating-model changes.*
+*Continuous engineering progression across Mandiant, FireEye, and Trellix since July 2013.*
 
 ### Distinguished Engineer, Site Reliability / Platform | Trellix
 *Jan 2026 - Present*
 
-- Defined reference architectures and operating standards for a multi-region AWS EKS platform supporting multiple product teams.
-- Established SLO/SLI design, alert-quality review, incident-review loops, and automated verification across delivery pipelines.
-- Partnered with security and compliance stakeholders to strengthen cloud governance and FedRAMP-aligned infrastructure controls.
-- Served as a technical escalation point and mentor for senior engineers, raising the bar for architecture review and operational discipline.
+- Defined reference architectures and operating standards for multi-region AWS/EKS platforms serving multiple product teams.
+- Established SLO/SLI design, alert reviews, post-incident reviews, and automated verification in delivery pipelines.
+- Partnered with security and compliance teams on cloud governance and FedRAMP-aligned infrastructure controls.
+- Guided architecture reviews, handled technical escalations, and mentored senior engineers in platform and reliability engineering.
 
 ### Principal Site Reliability Engineer | Trellix
 *Jan 2022 - Dec 2025*
 
-- Led multi-region AWS EKS platform design using Karpenter and spot-aware capacity strategies to improve scale, resilience, and cost efficiency.
-- Built a multi-cluster regional strategy, including IPv6 support, to improve deployment flexibility and service resilience.
-- Modernized delivery with infrastructure as code and GitOps using Terraform, Helm, and GitHub Actions for repeatable, lower-risk releases.
-- Expanded autoscaling and serverless patterns with HPA/VPA, Lambda, and RDS Serverless to reduce toil and overprovisioning.
-- Improved operational visibility with Prometheus, Grafana, CloudWatch, Fluent Bit, and New Relic.
-- Built Rust-based CLI and Lambda tooling to automate common SRE workflows.
+- Led multi-region, multi-cluster EKS platform design with IPv6 networking, Karpenter provisioning, and Spot capacity strategies.
+- Automated infrastructure provisioning and GitOps delivery with Terraform, Helm, and GitHub Actions.
+- Expanded horizontal and vertical pod autoscaling and serverless patterns to reduce manual operations and excess capacity.
+- Improved visibility across AWS and Kubernetes with Prometheus, Grafana, CloudWatch, Fluent Bit, and New Relic.
+- Built Rust CLI tools and Lambda functions to automate SRE workflows.
 
-### Principal SRE | FireEye / Trellix
+### Principal Site Reliability Engineer | FireEye (now Trellix)
 *Jan 2021 - Dec 2021*
 
-- Owned reliability for AWS production systems spanning container platforms, CI/CD automation, and data pipelines.
-- Reduced incident load through capacity tuning, safer retry behavior, and operational simplification across multi-tier services.
+- Owned reliability for AWS production systems spanning container platforms, CI/CD, and data pipelines.
+- Addressed recurring incidents through capacity tuning, safer retry behavior, and simplification of multi-tier services.
 
-### Senior SRE | FireEye
+### Senior Site Reliability Engineer | FireEye
 *Jan 2018 - Jan 2021*
 
-- Migrated legacy services to Kubernetes (EKS) and improved release safety with immutable deployments and health-based rollout gates.
-- Managed multiple EKS clusters supporting mission-critical services with a strong security and compliance posture.
-- Expanded serverless patterns to reduce operational toil and shrink blast radius for batch and ETL workflows.
+- Migrated legacy services to EKS with immutable deployments and health-based rollout gates.
+- Operated multiple EKS clusters supporting critical services with security and compliance requirements.
+- Applied serverless patterns to batch and ETL workloads to reduce operational toil and limit failure impact.
 
-### SRE | FireEye
+### Site Reliability Engineer | FireEye
 *Jan 2014 - Jan 2018*
 
-- Rebuilt CI/CD with Ansible, Terraform, Packer, and Consul to make releases consistent and repeatable.
-- Built big-data analytics platforms using EMR, AWS Data Pipeline, and Lambda for large-scale ETL workloads.
-- Authored runbooks, SOPs, and operational documentation to standardize deployment and response.
+- Automated infrastructure and deployment workflows with Ansible, Terraform, Packer, and Consul.
+- Built ETL and data-processing platforms with EMR, AWS Data Pipeline, and Lambda.
+- Documented runbooks and operating procedures for deployment and incident response.
 
-### SRE | Mandiant
+### Site Reliability Engineer | Mandiant
 *Jul 2013 - Dec 2013*
 
-- Built CI/CD with TeamCity and replaced brittle Bash deployments with Ansible-based workflows.
+- Built TeamCity CI/CD pipelines and replaced Bash deployment scripts with Ansible workflows.
 
 ## Earlier Experience
 
 ### Senior Technologist | Trans-Tel Central
 *Apr 2012 - Jul 2013*
 
-- Led PCI assessments and built repeatable compliance processes across varied client environments.
+- Led PCI assessments and developed repeatable compliance processes for client environments.
 
 ### Technology Consultant III | Hewlett-Packard
 *Sep 2010 - Mar 2012*
 
-- Managed 1,000+ VMware virtual machines for USAMITC, automated routine operations with PowerCLI, and improved platform uptime and throughput.
+- Managed 1,000+ VMware virtual machines for USAMITC and automated routine operations with PowerCLI.
 
 ### Computer Security Engineer | TASC Inc.
 *Sep 2007 - Sep 2010*
 
-- Designed VMware solutions for the U.S. Air Force, supported early large-scale virtualization, and conducted enterprise vulnerability assessments.
+- Designed VMware infrastructure for the U.S. Air Force and conducted enterprise vulnerability assessments.
 
 ### Network Security Analyst | MacAulay Brown
 *Nov 2006 - Sep 2007*
 
-- Performed real-time monitoring and incident response for the Air Force GIG and partnered with AFCERT on critical incidents.
+- Monitored the Air Force Global Information Grid and responded to incidents with AFCERT.
 
 ### Information Protection Technician | United States Air Force
 *Oct 2000 - Oct 2006*
 
-- Led a team of eight delivering boundary protection, vulnerability assessment, and intrusion detection for the largest Air Force communications squadron.
+- Led a team of eight delivering boundary protection, vulnerability assessment, and intrusion detection.
+
+## Selected Projects
+
+### Tend | Independent AI systems research
+https://tendlabs.rs
+
+- Develop a native Rust investigator that learns from permitted observations, tests predictions, and retains evidence for later investigations and independently checkable results.
+- Implement durable recovery that preserves evidence, authority, and spent work; compare adaptive methods with conventional baselines and document where simpler approaches match or outperform them.
+
+### Togetherward | Private immigration workspace
+https://togetherward.app
+
+- Build an end-to-end encrypted private case workspace with reviewed public guides, explicit source provenance, and dated information to help people navigate the U.S. immigration process.
 
 ## Education
 
@@ -103,11 +118,3 @@ CISSP • RHCSA • Security+
 ## Open Source / Community
 
 Rust Language Release Team volunteer (2018 - 2020): testing, documentation, and community support.
-
-[avatar]: https://avatars.githubusercontent.com/u/30608?s=400&u=9981702b118cd607737f561e666b64b6ed9475c8&v=4
-[github]: https://github.com/jkordish
-[gh]: https://cdn4.iconfinder.com/data/icons/social-media-logos-6/512/71-github-20.png
-[linkedin]: https://linkedin.com/in/jkordish
-[lnk]: https://cdn4.iconfinder.com/data/icons/social-media-icons-the-circle-set/48/linkedin_circle-20.png
-[email]: https://cdn4.iconfinder.com/data/icons/web-ui-color/128/Mail-20.png
-[mail]: mailto:joe@kordish.rs
