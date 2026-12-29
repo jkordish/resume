@@ -28,13 +28,12 @@ Distinguished Engineer with 20+ years in infrastructure and security, including 
 ### Distinguished Engineer, Site Reliability / Platform | Trellix
 *Jan 2026 - Present*
 
-- Designed and built an AI SRE platform on Amazon Bedrock with MCP tooling for alert triage, Kubernetes diagnosis, and human-approved remediation; deployed it across all 13 production EKS clusters.
-- Led EKS and Karpenter upgrades across approximately 19 clusters in seven AWS regions, using canary rollouts and QA approval gates.
-- Upgraded Terraform from 0.14 to 1.6 across approximately 100 state files and replaced legacy deployments with GitHub Actions, OIDC federation, production approvals, and nightly drift detection across 20+ workspaces.
-- Rebuilt a configuration API on API Gateway and Lambda, preserving compatibility with approximately 280 automation jobs and reducing per-service reads from 9-37 API calls to one.
-- Independently built a Terraform-defined streaming proof of concept using MSK Serverless, EMR Serverless Spark, Apache Iceberg/Glue, and optional Managed Flink; validated it end to end in nonproduction and presented it with AWS.
-- Diagnosed and corrected a cloud networking cost regression across 12 production clusters in about a day; validation observed zero errors across approximately 105,000 downloads.
-- Established an engineering RFC process and authored the annual platform roadmap spanning Kubernetes lifecycle, GitOps, resilience, and observability.
+- Created an AI SRE platform and took it from initial architecture through rollout across all 13 production EKS clusters, integrating Amazon Bedrock and MCP tooling for alert triage, Kubernetes diagnosis, and human-approved remediation.
+- Defined the annual platform roadmap and established an engineering RFC process for AWS/Kubernetes infrastructure spanning approximately 19 clusters in seven regions, covering platform lifecycle, delivery automation, resilience, and observability.
+- Established a common infrastructure delivery model across 20+ workspaces, with GitHub Actions, OIDC federation, production approval gates, and automated drift detection; modernized the underlying Terraform estate of approximately 100 state files.
+- Redesigned a shared configuration API supporting approximately 280 automation jobs, preserving client compatibility while consolidating per-service reads from 9-37 API calls to one.
+- Resolved a systemic cloud networking cost regression across 12 production clusters in about a day; validated the production change against approximately 105,000 downloads with zero observed errors.
+- Designed a serverless streaming alternative and validated it through an end-to-end, nonproduction Terraform proof of concept using MSK Serverless, EMR Serverless Spark, and Apache Iceberg/Glue; presented the design with AWS.
 
 ### Principal Site Reliability Engineer | Trellix
 *Jan 2022 - Dec 2025*
