@@ -105,10 +105,10 @@ https://tendlabs.rs
 - Develop a native Rust investigator that learns from permitted observations, tests predictions, and retains evidence for later investigations and independently checkable results.
 - Implement durable recovery that preserves evidence, authority, and spent work; compare adaptive methods with conventional baselines and document where simpler approaches match or outperform them.
 
-### Togetherward | Private immigration workspace
-https://togetherward.app
+### Guild | Rust/WASM automation runtime (pre-alpha)
+https://github.com/jkordish/Guild
 
-- Build an end-to-end encrypted private case workspace with reviewed public guides, explicit source provenance, and dated information to help people navigate the U.S. immigration process.
+- Develop a Rust/Wasmtime automation runtime with capability permissions enforced by the host, durable execution and evidence records, signed bundles, OCI distribution, and a stdio MCP interface.
 
 ## Education
 
