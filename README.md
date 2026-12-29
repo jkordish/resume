@@ -1,6 +1,6 @@
 # Joseph Kordish
 
-**Distinguished Engineer | SRE, Platform Infrastructure & Cloud Security**
+**Distinguished Engineer | SRE, Platform Infrastructure & Applied AI**
 
 San Antonio, TX · Remote · Open to international relocation
 
@@ -8,7 +8,7 @@ San Antonio, TX · Remote · Open to international relocation
 
 ## Summary
 
-Distinguished Engineer with 20+ years in infrastructure and security, including 13+ years across Mandiant, FireEye, and Trellix. Designs and operates multi-region AWS/EKS platforms and establishes technical standards for reliability, delivery, and cloud governance. Hands-on work spans Kubernetes capacity management, Linux, networking, incident response, and Rust operational tooling. Independent projects explore evidence-driven AI systems and secure private workspaces.
+Distinguished Engineer with 20+ years in infrastructure and security, including 13+ years across Mandiant, FireEye, and Trellix. Builds and operates multi-region AWS/Kubernetes platforms and production AI tools for SRE. Hands-on technical leadership spans reliability, cloud delivery, distributed data systems, and operational automation, from architecture and implementation through rollout and incident response.
 
 ## Skills
 
@@ -16,7 +16,8 @@ Distinguished Engineer with 20+ years in infrastructure and security, including 
 - **Automation & Delivery:** Terraform, Helm, Ansible, Packer, GitHub Actions, GitOps, CI/CD
 - **Reliability & Operations:** SLOs/SLIs, incident response, post-incident reviews, capacity planning, autoscaling, runbooks
 - **Observability:** Prometheus, Grafana, CloudWatch, Fluent Bit, New Relic
-- **Data Platforms:** Kafka/MSK, Flink, OpenSearch, EMR/Spark, Apache Iceberg, S3, Lambda
+- **Applied AI:** Amazon Bedrock, MCP tooling, model tiering, AI-assisted triage, human-approved remediation
+- **Data Platforms:** Kafka/MSK, Flink, OpenSearch, EMR/Spark, Apache Iceberg, Glue, S3, Lambda
 - **Security & Governance:** Cloud governance, FedRAMP-aligned infrastructure controls, PCI DSS, SOC 2, vulnerability assessment
 - **Systems Tooling:** Rust, Python, Go, shell scripting, CLI and AWS Lambda automation
 
@@ -27,10 +28,13 @@ Distinguished Engineer with 20+ years in infrastructure and security, including 
 ### Distinguished Engineer, Site Reliability / Platform | Trellix
 *Jan 2026 - Present*
 
-- Defined reference architectures and operating standards for multi-region AWS/EKS platforms serving multiple product teams.
-- Established SLO/SLI design, alert reviews, post-incident reviews, and automated verification in delivery pipelines.
-- Partnered with security and compliance teams on cloud governance and FedRAMP-aligned infrastructure controls.
-- Guided architecture reviews, handled technical escalations, and mentored senior engineers in platform and reliability engineering.
+- Designed and built an AI SRE platform on Amazon Bedrock with MCP tooling for alert triage, Kubernetes diagnosis, and human-approved remediation; deployed it across all 13 production EKS clusters.
+- Led EKS and Karpenter upgrades across approximately 19 clusters in seven AWS regions, using canary rollouts and QA approval gates.
+- Upgraded Terraform from 0.14 to 1.6 across approximately 100 state files and replaced legacy deployments with GitHub Actions, OIDC federation, production approvals, and nightly drift detection across 20+ workspaces.
+- Rebuilt a configuration API on API Gateway and Lambda, preserving compatibility with approximately 280 automation jobs and reducing per-service reads from 9-37 API calls to one.
+- Independently built a Terraform-defined streaming proof of concept using MSK Serverless, EMR Serverless Spark, Apache Iceberg/Glue, and optional Managed Flink; validated it end to end in nonproduction and presented it with AWS.
+- Diagnosed and corrected a cloud networking cost regression across 12 production clusters in about a day; validation observed zero errors across approximately 105,000 downloads.
+- Established an engineering RFC process and authored the annual platform roadmap spanning Kubernetes lifecycle, GitOps, resilience, and observability.
 
 ### Principal Site Reliability Engineer | Trellix
 *Jan 2022 - Dec 2025*
