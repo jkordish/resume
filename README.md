@@ -8,18 +8,15 @@ San Antonio, TX · Remote · Open to international relocation
 
 ## Summary
 
-Distinguished Engineer with 20+ years in infrastructure and security, including 13+ years across Mandiant, FireEye, and Trellix. Builds and operates multi-region AWS/Kubernetes platforms and production AI tools for SRE. Hands-on technical leadership spans reliability, cloud delivery, distributed data systems, and operational automation, from architecture and implementation through rollout and incident response.
+Distinguished Engineer with 20+ years in infrastructure and security, including 13+ years across Mandiant, FireEye, and Trellix. Defines platform architecture and builds multi-region AWS/Kubernetes systems, infrastructure delivery controls, and AI tools for incident investigation and human-approved remediation.
 
 ## Skills
 
-- **Cloud & Platform:** AWS, Kubernetes (EKS), Karpenter, multi-region architecture, Linux, networking, IPv6
-- **Automation & Delivery:** Terraform, Helm, Ansible, Packer, GitHub Actions, GitOps, CI/CD
-- **Reliability & Operations:** SLOs/SLIs, incident response, post-incident reviews, capacity planning, autoscaling, runbooks
-- **Observability:** Prometheus, Grafana, CloudWatch, Fluent Bit, New Relic
-- **Applied AI:** Amazon Bedrock, MCP tooling, model tiering, AI-assisted triage, human-approved remediation
-- **Data Platforms:** Kafka/MSK, Flink, OpenSearch, EMR/Spark, Apache Iceberg, Glue, S3, Lambda
-- **Security & Governance:** Cloud governance, FedRAMP-aligned infrastructure controls, PCI DSS, SOC 2, vulnerability assessment
-- **Systems Tooling:** Rust, Python, Go, shell scripting, CLI and AWS Lambda automation
+- **Infrastructure:** AWS, Kubernetes (EKS), Karpenter, Linux, networking, IPv6
+- **Delivery & Reliability:** Terraform, GitHub Actions, GitOps, incident response, SLOs/SLIs, Prometheus, Grafana
+- **AI & Systems:** Amazon Bedrock, MCP, Rust, Python, shell scripting
+- **Data Platforms:** Kafka/MSK, Spark/EMR, Flink, Apache Iceberg, OpenSearch
+- **Cloud Security:** IAM, least-privilege design, FedRAMP-aligned infrastructure controls, PCI DSS
 
 ## Professional Experience
 
@@ -28,41 +25,35 @@ Distinguished Engineer with 20+ years in infrastructure and security, including 
 ### Distinguished Engineer, Site Reliability / Platform | Trellix
 *Jan 2026 - Present*
 
-- Created an AI SRE platform and took it from initial architecture through rollout across all 13 production EKS clusters, integrating Amazon Bedrock and MCP tooling for alert triage, Kubernetes diagnosis, and human-approved remediation.
-- Defined the annual platform roadmap and established an engineering RFC process for AWS/Kubernetes infrastructure spanning approximately 19 clusters in seven regions, covering platform lifecycle, delivery automation, resilience, and observability.
-- Established a common infrastructure delivery model across 20+ workspaces, with GitHub Actions, OIDC federation, production approval gates, and automated drift detection; modernized the underlying Terraform estate of approximately 100 state files.
-- Redesigned a shared configuration API supporting approximately 280 automation jobs, preserving client compatibility while consolidating per-service reads from 9-37 API calls to one.
-- Resolved a systemic cloud networking cost regression across 12 production clusters in about a day; validated the production change against approximately 105,000 downloads with zero observed errors.
-- Designed a serverless streaming alternative and validated it through an end-to-end, nonproduction Terraform proof of concept using MSK Serverless, EMR Serverless Spark, and Apache Iceberg/Glue; presented the design with AWS.
+- Designed and built an AI SRE platform using Amazon Bedrock and MCP tools, taking it from initial architecture to all 13 production EKS clusters; combined read-only investigation with human-approved remediation and chat-based review for on-call engineers.
+- Defined the annual platform roadmap and established an engineering RFC process for approximately 19 EKS clusters across seven AWS regions; a design review prompted a redesign from batch provisioning to per-tenant workflows.
+- Redesigned a shared configuration API to consolidate per-service reads from 9-37 calls to one, while a compatibility layer kept approximately 280 automation jobs unchanged.
+- Consolidated infrastructure delivery across 20+ workspaces into GitHub Actions pipelines with OIDC federation, saved-plan applies, production approval gates, and nightly drift detection; upgraded the underlying Terraform estate of approximately 100 state files.
+- Designed and validated a nonproduction streaming proof of concept in Terraform using MSK Serverless, EMR Serverless Spark, and Iceberg/Glue; kept lake writes in Spark and reserved Flink for application logic, then presented the design with AWS.
+- Diagnosed and reversed a cloud networking cost regression across 12 production clusters in about a day; validated the change against approximately 105,000 downloads with zero observed errors.
 
 ### Principal Site Reliability Engineer | Trellix
 *Jan 2022 - Dec 2025*
 
-- Led multi-region, multi-cluster EKS platform design with IPv6 networking, Karpenter provisioning, and Spot capacity strategies.
-- Automated infrastructure provisioning and GitOps delivery with Terraform, Helm, and GitHub Actions.
-- Expanded horizontal and vertical pod autoscaling and serverless patterns to reduce manual operations and excess capacity.
-- Improved visibility across AWS and Kubernetes with Prometheus, Grafana, CloudWatch, Fluent Bit, and New Relic.
-- Built Rust CLI tools and Lambda functions to automate SRE workflows.
+- Led multi-region EKS platform design around IPv6 networking, Karpenter provisioning, Spot capacity, and workload autoscaling.
+- Built repeatable infrastructure provisioning and GitOps delivery with Terraform, Helm, and GitHub Actions.
+- Built Rust CLI and Lambda automation for SRE workflows and expanded production observability with Prometheus, Grafana, and CloudWatch.
 
 ### Principal Site Reliability Engineer | FireEye (now Trellix)
 *Jan 2021 - Dec 2021*
 
-- Owned reliability for AWS production systems spanning container platforms, CI/CD, and data pipelines.
-- Addressed recurring incidents through capacity tuning, safer retry behavior, and simplification of multi-tier services.
+- Owned reliability across AWS container platforms, CI/CD, and data pipelines; addressed recurring failures through capacity tuning, retry behavior changes, and service simplification.
 
 ### Senior Site Reliability Engineer | FireEye
 *Jan 2018 - Jan 2021*
 
 - Migrated legacy services to EKS with immutable deployments and health-based rollout gates.
-- Operated multiple EKS clusters supporting critical services with security and compliance requirements.
-- Applied serverless patterns to batch and ETL workloads to reduce operational toil and limit failure impact.
+- Applied serverless patterns to batch and ETL processing.
 
 ### Site Reliability Engineer | FireEye
 *Jan 2014 - Jan 2018*
 
-- Automated infrastructure and deployment workflows with Ansible, Terraform, Packer, and Consul.
-- Built ETL and data-processing platforms with EMR, AWS Data Pipeline, and Lambda.
-- Documented runbooks and operating procedures for deployment and incident response.
+- Automated infrastructure and deployments with Ansible and Terraform; built ETL platforms using EMR, AWS Data Pipeline, and Lambda.
 
 ### Site Reliability Engineer | Mandiant
 *Jul 2013 - Dec 2013*
@@ -79,7 +70,7 @@ Distinguished Engineer with 20+ years in infrastructure and security, including 
 ### Technology Consultant III | Hewlett-Packard
 *Sep 2010 - Mar 2012*
 
-- Managed 1,000+ VMware virtual machines for USAMITC and automated routine operations with PowerCLI.
+- Managed 1,000+ VMware virtual machines for USAMITC and automated operations with PowerCLI.
 
 ### Computer Security Engineer | TASC Inc.
 *Sep 2007 - Sep 2010*
@@ -101,13 +92,13 @@ Distinguished Engineer with 20+ years in infrastructure and security, including 
 ### Tend | Independent AI systems research
 https://tendlabs.rs
 
-- Develop a native Rust investigator that learns from permitted observations, tests predictions, and retains evidence for later investigations and independently checkable results.
-- Implement durable recovery that preserves evidence, authority, and spent work; compare adaptive methods with conventional baselines and document where simpler approaches match or outperform them.
+- Develop a native Rust investigator that learns from controlled experiments, retains models and reusable tests, and applies that knowledge to later investigations.
+- Implement permission boundaries, separate result checking, and recovery after process interruptions; compare learning mechanisms with conventional baselines and document where simpler methods match or outperform them.
 
-### Guild | Rust/WASM automation runtime (pre-alpha)
+### Guild | Rust/WASM operational automation (pre-alpha)
 https://github.com/jkordish/Guild
 
-- Develop a Rust/Wasmtime automation runtime with capability permissions enforced by the host, durable execution and evidence records, signed bundles, OCI distribution, and a stdio MCP interface.
+- Build a Rust/Wasmtime runtime with host-enforced permissions and persistent records of successful, failed, and rejected runs; provide CLI and MCP interfaces for inspecting code identity, permissions, and outcomes.
 
 ## Education
 
