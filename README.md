@@ -1,6 +1,6 @@
 # Joseph Kordish
 
-**Distinguished Engineer | SRE, Platform Infrastructure & Applied AI**
+**Distinguished Engineer | Distributed Systems, SRE & Applied AI**
 
 San Antonio, TX · Remote · Open to international relocation
 
@@ -8,15 +8,15 @@ San Antonio, TX · Remote · Open to international relocation
 
 ## Summary
 
-Distinguished Engineer with 20+ years in infrastructure and security, including 13+ years across Mandiant, FireEye, and Trellix. Defines platform architecture and builds multi-region AWS/Kubernetes systems, infrastructure delivery controls, and AI tools for incident investigation and human-approved remediation.
+Distinguished Engineer with 20+ years in infrastructure and security, including 13+ years across Mandiant, FireEye, and Trellix. Designs and operates distributed systems on AWS/Kubernetes, sets platform architecture and delivery standards, and builds production AI tools for incident investigation and human-approved remediation.
 
 ## Skills
 
-- **Infrastructure:** AWS, Kubernetes (EKS), Karpenter, Linux, networking, IPv6
-- **Delivery & Reliability:** Terraform, GitHub Actions, GitOps, incident response, SLOs/SLIs, Prometheus, Grafana
-- **AI & Systems:** Amazon Bedrock, MCP, Rust, Python, shell scripting
+- **Infrastructure:** AWS, Kubernetes (EKS), Karpenter, Linux, networking, IPv6, DNS
+- **Delivery & Reliability:** Infrastructure as Code (IaC), Terraform, Helm, GitHub Actions, CI/CD, GitOps, incident response, observability, SLOs/SLIs, Prometheus, Grafana, CloudWatch
+- **AI & Systems:** Amazon Bedrock, Model Context Protocol (MCP), Rust, Python, Bash
 - **Data Platforms:** Kafka/MSK, Spark/EMR, Flink, Apache Iceberg, OpenSearch
-- **Cloud Security:** IAM, least-privilege design, FedRAMP-aligned infrastructure controls, PCI DSS
+- **Cloud Security:** IAM, OIDC federation, least-privilege design, FedRAMP-aligned infrastructure controls, PCI DSS
 
 ## Professional Experience
 
@@ -25,12 +25,13 @@ Distinguished Engineer with 20+ years in infrastructure and security, including 
 ### Distinguished Engineer, Site Reliability / Platform | Trellix
 *Jan 2026 - Present*
 
-- Designed and built an AI SRE platform using Amazon Bedrock and MCP tools, taking it from initial architecture to all 13 production EKS clusters; combined read-only investigation with human-approved remediation and chat-based review for on-call engineers.
-- Defined the annual platform roadmap and established an engineering RFC process for approximately 19 EKS clusters across seven AWS regions; a design review prompted a redesign from batch provisioning to per-tenant workflows.
-- Redesigned a shared configuration API to consolidate per-service reads from 9-37 calls to one, while a compatibility layer kept approximately 280 automation jobs unchanged.
+- Designed and built an AI SRE platform on Amazon Bedrock with MCP tools for alert triage and Kubernetes diagnosis across all 13 production EKS clusters; enforced read-only investigation and human approval for remediation, with chat-based review for on-call engineers.
+- Defined the platform roadmap and established an engineering RFC process for approximately 19 EKS clusters across seven AWS regions. Led Kubernetes lifecycle changes with canary rollouts and QA approval; a design review redirected batch provisioning into per-tenant workflows.
+- Redesigned and implemented a shared configuration API on API Gateway and Lambda; a compatibility layer kept approximately 280 automation jobs unchanged while per-service reads fell from 9-37 calls to one.
 - Consolidated infrastructure delivery across 20+ workspaces into GitHub Actions pipelines with OIDC federation, saved-plan applies, production approval gates, and nightly drift detection; upgraded the underlying Terraform estate of approximately 100 state files.
 - Designed and validated a nonproduction streaming proof of concept in Terraform using MSK Serverless, EMR Serverless Spark, and Iceberg/Glue; kept lake writes in Spark and reserved Flink for application logic, then presented the design with AWS.
-- Diagnosed and reversed a cloud networking cost regression across 12 production clusters in about a day; validated the change against approximately 105,000 downloads with zero observed errors.
+- Diagnosed the root cause of a cloud networking cost regression and reversed it across 12 production clusters in about a day; validated approximately 105,000 downloads with zero observed errors.
+- Advised a SaaS platform launch through an infrastructure readiness assessment covering SLO targets, recovery objectives (RTO/RPO), and prioritized blockers; participated in AWS Well-Architected reviews.
 
 ### Principal Site Reliability Engineer | Trellix
 *Jan 2022 - Dec 2025*
@@ -95,10 +96,10 @@ https://tendlabs.rs
 - Develop a native Rust investigator that learns from controlled experiments, retains models and reusable tests, and applies that knowledge to later investigations.
 - Implement permission boundaries, separate result checking, and recovery after process interruptions; compare learning mechanisms with conventional baselines and document where simpler methods match or outperform them.
 
-### Guild | Rust/WASM operational automation (pre-alpha)
+### Guild | Rust/WebAssembly operational automation (pre-alpha)
 https://github.com/jkordish/Guild
 
-- Build a Rust/Wasmtime runtime with host-enforced permissions and persistent records of successful, failed, and rejected runs; provide CLI and MCP interfaces for inspecting code identity, permissions, and outcomes.
+- Build a Rust/Wasmtime runtime with host-enforced permissions, signed artifact exchange, and persistent records of successful, failed, and rejected runs; provide CLI and MCP interfaces for inspecting code identity, permissions, and outcomes.
 
 ## Education
 
