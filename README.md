@@ -8,7 +8,7 @@ San Antonio, TX · Remote · Open to international relocation
 
 ## Summary
 
-Distinguished Engineer with 20+ years in infrastructure and security, including 13+ years across Mandiant, FireEye, and Trellix. Designs and operates distributed systems on AWS/Kubernetes, sets platform architecture and delivery standards, and builds production AI tools for incident investigation and human-approved remediation.
+Distinguished Engineer designing and operating AWS/Kubernetes infrastructure spanning approximately 19 EKS clusters across seven regions. Built an AI SRE platform using Amazon Bedrock and MCP, deployed across all 13 production clusters with human-approved remediation. Defines platform architecture and delivery controls, with 20+ years in production systems and security.
 
 ## Skills
 
@@ -26,10 +26,10 @@ Distinguished Engineer with 20+ years in infrastructure and security, including 
 *Jan 2026 - Present*
 
 - Designed and built an AI SRE platform on Amazon Bedrock with MCP tools for alert triage and Kubernetes diagnosis across all 13 production EKS clusters; enforced read-only investigation and human approval for remediation, with chat-based review for on-call engineers.
-- Defined the platform roadmap and established an engineering RFC process for approximately 19 EKS clusters across seven AWS regions. Led Kubernetes lifecycle changes with canary rollouts and QA approval; a design review redirected batch provisioning into per-tenant workflows.
+- Defined the platform roadmap and established an engineering RFC process for approximately 19 EKS clusters across seven AWS regions. Led Kubernetes lifecycle changes with canary rollouts and QA approval; redirected provisioning through design review to per-tenant workflows, scoping execution failures and production approvals by tenant.
 - Redesigned and implemented a shared configuration API on API Gateway and Lambda; a compatibility layer kept approximately 280 automation jobs unchanged while per-service reads fell from 9-37 calls to one.
-- Consolidated infrastructure delivery across 20+ workspaces into GitHub Actions pipelines with OIDC federation, saved-plan applies, production approval gates, and nightly drift detection; upgraded the underlying Terraform estate of approximately 100 state files.
-- Designed and validated a nonproduction streaming proof of concept in Terraform using MSK Serverless, EMR Serverless Spark, and Iceberg/Glue; kept lake writes in Spark and reserved Flink for application logic, then presented the design with AWS.
+- Established a common infrastructure release path across 20+ workspaces and approximately 100 Terraform state files, using GitHub Actions, OIDC federation, saved-plan applies, production approval gates, and nightly drift detection.
+- Independently built a Terraform-defined, nonproduction streaming proof of concept to evaluate lower-cost ingestion using MSK Serverless, EMR Serverless Spark, and Iceberg/Glue; assigned lake writes to Spark and application logic to optional Flink, validated end to end, and presented with AWS.
 - Diagnosed the root cause of a cloud networking cost regression and reversed it across 12 production clusters in about a day; validated approximately 105,000 downloads with zero observed errors.
 - Advised a SaaS platform launch through an infrastructure readiness assessment covering SLO targets, recovery objectives (RTO/RPO), and prioritized blockers; participated in AWS Well-Architected reviews.
 
